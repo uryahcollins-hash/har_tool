@@ -1,0 +1,12 @@
+{
+  "name": "analyzer",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.3",
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^16.4.5",
+    "openai": "^6.42.0"
+  },
+  "type": "module"
+}

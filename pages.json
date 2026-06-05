@@ -1,0 +1,5 @@
+[
+  { "name": "homepage", "url": "https://example.com" },
+  { "name": "product",  "url": "https://example.com/product/1" },
+  { "name": "checkout", "url": "https://example.com/checkout" }
+]
